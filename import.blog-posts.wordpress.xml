@@ -1,0 +1,677 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+<title>Literati Blog Posts Import</title>
+<link>http://songhai-lane.local</link>
+<description>Twenty sample Literati posts for WordPress custom post types</description>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<language>en-US</language>
+<wp:wxr_version>1.2</wp:wxr_version>
+<wp:base_site_url>http://songhai-lane.local</wp:base_site_url>
+<wp:base_blog_url>http://songhai-lane.local</wp:base_blog_url>
+<item>
+<title>Morning Notes from a Quiet Desk</title>
+<link>http://songhai-lane.local/morning-notes-from-a-quiet-desk</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=journals&amp;p=100</guid>
+<description></description>
+<content:encoded><![CDATA[The morning began before the messages arrived. I made tea, opened the window, and let the room gather itself around the small rituals that make work feel possible.
+
+There is a kind of clarity that only appears before the world starts asking for answers. In that hour, I wrote without trying to impress anyone. I wrote to notice what was still true after a difficult week.
+
+By the time the city grew louder, the page had already given me a place to stand. That may be the quiet promise of journaling: not to solve life, but to help us hear it without flinching.]]></content:encoded>
+<excerpt:encoded><![CDATA[A reflective journal entry about building a calmer creative routine before the day becomes noisy.]]></excerpt:encoded>
+<wp:post_id>100</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[morning-notes-from-a-quiet-desk]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[journals]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Personal]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>What I Learned from Taking the Long Way Home</title>
+<link>http://songhai-lane.local/what-i-learned-from-taking-the-long-way-home</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=journals&amp;p=101</guid>
+<description></description>
+<content:encoded><![CDATA[The map suggested the fastest road, but the fastest road had nothing to say. I took the longer route along the water, past market stalls, old walls, and people arranging fruit as if color itself had a rhythm.
+
+Travel changes when you stop treating arrival as the only point. The long way home gave me small evidence of a place breathing in public: children racing beside parked cars, a woman laughing into her phone, a man sweeping dust from a doorway he would sweep again tomorrow.
+
+I returned later than planned, but with more than I had gone looking for. Some journeys do not expand the map. They expand attention.]]></content:encoded>
+<excerpt:encoded><![CDATA[A travel journal about slowing down, missing the shortcut, and finding a better story along the way.]]></excerpt:encoded>
+<wp:post_id>101</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[what-i-learned-from-taking-the-long-way-home]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[journals]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Travel]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>A Week of Reading Slowly</title>
+<link>http://songhai-lane.local/a-week-of-reading-slowly</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=journals&amp;p=102</guid>
+<description></description>
+<content:encoded><![CDATA[I used to measure reading by numbers: pages finished, chapters cleared, books stacked into proof of discipline. This week I tried something quieter. I read slowly.
+
+A paragraph could hold me for ten minutes. A sentence could send me back to a memory I had not visited in years. The book became less like a task and more like a room with windows.
+
+Slow reading reminded me that attention is not a delay. It is the point. Some books do not ask to be consumed. They ask to be kept company.]]></content:encoded>
+<excerpt:encoded><![CDATA[A journal on reading fewer pages with more attention and letting books linger longer.]]></excerpt:encoded>
+<wp:post_id>102</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[a-week-of-reading-slowly]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[journals]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Books]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Learning to Leave Space in the Plan</title>
+<link>http://songhai-lane.local/learning-to-leave-space-in-the-plan</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=journals&amp;p=103</guid>
+<description></description>
+<content:encoded><![CDATA[Every plan I made last month was too full. I confused preparation with control, then wondered why the work felt airless.
+
+This week I left blanks on purpose. I kept the important commitments, but gave the day soft edges. The result was not chaos. It was movement. Ideas had somewhere to enter without knocking everything over.
+
+A useful plan should hold the shape of intention, not the weight of perfection. The blank space is not wasted. It is where the living part of the work can happen.]]></content:encoded>
+<excerpt:encoded><![CDATA[A practical reflection on planning creative work without removing room for surprise.]]></excerpt:encoded>
+<wp:post_id>103</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[learning-to-leave-space-in-the-plan]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[journals]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Creative Process]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>The Small Courage of Beginning Again</title>
+<link>http://songhai-lane.local/the-small-courage-of-beginning-again</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=journals&amp;p=104</guid>
+<description></description>
+<content:encoded><![CDATA[The notebook had been untouched for months. I opened it expecting accusation, but found only my own handwriting waiting with surprising gentleness.
+
+Beginning again is not always dramatic. Sometimes it is a pen uncapped, a document reopened, a sentence allowed to be ordinary until it becomes useful. The courage is small, but it is real.
+
+I wrote three lines that day. Not enough to finish anything, but enough to return. That was the whole victory.]]></content:encoded>
+<excerpt:encoded><![CDATA[A personal journal about returning to abandoned work with patience instead of shame.]]></excerpt:encoded>
+<wp:post_id>104</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[the-small-courage-of-beginning-again]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[journals]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Personal]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>After the Rain Learns Our Names</title>
+<link>http://songhai-lane.local/after-the-rain-learns-our-names</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=poems&amp;p=105</guid>
+<description></description>
+<content:encoded><![CDATA[After the rain learns our names
+it writes them softly on the road,
+then lets the sun pronounce them.
+
+Every roof keeps a little thunder.
+Every leaf rehearses green again.
+
+We walk through the washed afternoon
+carrying our bright, temporary reflections
+like proof that we were here,
+and that being here was enough.]]></content:encoded>
+<excerpt:encoded><![CDATA[A free verse poem about renewal, memory, and the hush that follows rain.]]></excerpt:encoded>
+<wp:post_id>105</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[after-the-rain-learns-our-names]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[poems]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Free Verse]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Inventory of Light</title>
+<link>http://songhai-lane.local/inventory-of-light</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=poems&amp;p=106</guid>
+<description></description>
+<content:encoded><![CDATA[One strip beneath the kitchen door.
+One coin on the river.
+One lamp beside a book left open
+as if sleep were only a comma.
+
+Light arrives in small economies,
+spending itself on dust,
+on glass,
+on the face of someone listening.
+
+I count what I can keep:
+the window, the match,
+the late gold on your hands.]]></content:encoded>
+<excerpt:encoded><![CDATA[A lyrical poem cataloging ordinary forms of light and the memories they hold.]]></excerpt:encoded>
+<wp:post_id>106</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[inventory-of-light]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[poems]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Lyrical]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Instructions for Holding a Silence</title>
+<link>http://songhai-lane.local/instructions-for-holding-a-silence</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=poems&amp;p=107</guid>
+<description></description>
+<content:encoded><![CDATA[Do not close your fist around it.
+Silence bruises easily.
+
+Let it rest in the room
+between the chair and the window,
+where dust turns slowly
+in the afternoon.
+
+If someone speaks,
+do not punish the breaking.
+A silence held with love
+knows how to become listening.]]></content:encoded>
+<excerpt:encoded><![CDATA[A meditative poem about silence as care, restraint, and attention.]]></excerpt:encoded>
+<wp:post_id>107</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[instructions-for-holding-a-silence]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[poems]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Meditative]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>City with a Borrowed Moon</title>
+<link>http://songhai-lane.local/city-with-a-borrowed-moon</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=poems&amp;p=108</guid>
+<description></description>
+<content:encoded><![CDATA[The city wears a borrowed moon
+above its wires and water tanks.
+
+Buses cough blue smoke into midnight.
+A bakery glows like a secret.
+Someone in a fourth-floor room
+waters a plant by phone light.
+
+We are all borrowing brightness,
+passing it window to window,
+calling it enough to get home.]]></content:encoded>
+<excerpt:encoded><![CDATA[An urban poem about night buses, windows, and borrowed brightness.]]></excerpt:encoded>
+<wp:post_id>108</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[city-with-a-borrowed-moon]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[poems]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Urban]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Before the First Word</title>
+<link>http://songhai-lane.local/before-the-first-word</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=poems&amp;p=109</guid>
+<description></description>
+<content:encoded><![CDATA[Before the first word
+there is a room made of waiting.
+
+The page does not demand beauty.
+It asks for a door.
+
+So the hand lowers.
+The breath returns.
+Ink gathers its small weather.
+
+Then one word steps forward,
+and the silence changes shape.]]></content:encoded>
+<excerpt:encoded><![CDATA[A poem about the breath before writing begins.]]></excerpt:encoded>
+<wp:post_id>109</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[before-the-first-word]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[poems]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Writing]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>A Letter to the Friend I Keep Missing</title>
+<link>http://songhai-lane.local/a-letter-to-the-friend-i-keep-missing</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=letters&amp;p=110</guid>
+<description></description>
+<content:encoded><![CDATA[Dear friend,
+
+I have started three messages to you this week and abandoned all of them because they sounded too small for how much I miss you. That is the strange thing about distance. It makes ordinary words feel underdressed.
+
+I wanted to tell you that I passed the bakery we liked, and for a second I expected you to be beside me making a joke before I could make mine. I wanted to tell you that some friendships become part of the weather of a life. You notice them most when the air changes.
+
+Write when you can. I am still here, keeping a chair in the conversation for you.]]></content:encoded>
+<excerpt:encoded><![CDATA[A warm letter about distance, friendship, and the ordinary work of staying connected.]]></excerpt:encoded>
+<wp:post_id>110</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[a-letter-to-the-friend-i-keep-missing]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[letters]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Friendship]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1512314889357-e157c22f938d?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>To the Younger Writer Who Wants to Quit</title>
+<link>http://songhai-lane.local/to-the-younger-writer-who-wants-to-quit</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=letters&amp;p=111</guid>
+<description></description>
+<content:encoded><![CDATA[Dear younger writer,
+
+You are allowed to be bad at the beginning. In fact, the beginning often requires it. Do not mistake roughness for failure. Roughness is the place where the work is still telling you what it wants to become.
+
+Keep the pages that embarrass you. They are evidence that you tried before you knew how. One day you will read them with tenderness instead of shame.
+
+Write the next sentence. That is the whole assignment for today.]]></content:encoded>
+<excerpt:encoded><![CDATA[An encouraging letter to a young writer learning patience with unfinished work.]]></excerpt:encoded>
+<wp:post_id>111</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[to-the-younger-writer-who-wants-to-quit]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[letters]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Writing]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Dear City, I Am Learning Your Pace</title>
+<link>http://songhai-lane.local/dear-city-i-am-learning-your-pace</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=letters&amp;p=112</guid>
+<description></description>
+<content:encoded><![CDATA[Dear city,
+
+At first I thought you were only loud. Your traffic, your vendors, your doors opening and closing late into the night. I mistook movement for impatience.
+
+Now I am learning your pace. The morning buses have their own grammar. The markets understand color better than any classroom. Even your silence arrives in fragments, tucked between generators and rain.
+
+I do not belong to you yet, but I am listening. Perhaps that is how belonging begins.]]></content:encoded>
+<excerpt:encoded><![CDATA[A letter to a city about noise, belonging, and learning a new rhythm.]]></excerpt:encoded>
+<wp:post_id>112</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[dear-city-i-am-learning-your-pace]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[letters]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Place]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>A Note for the Day After Bad News</title>
+<link>http://songhai-lane.local/a-note-for-the-day-after-bad-news</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=letters&amp;p=113</guid>
+<description></description>
+<content:encoded><![CDATA[Dear one,
+
+The day after bad news can feel strangely ordinary. The kettle still clicks off. The phone still lights up. Someone still asks what you want for dinner, as if the world has not shifted under your feet.
+
+Move slowly today. Let ordinary things help without demanding that they fix anything. Drink water. Open a window. Answer only what must be answered.
+
+You do not have to become brave all at once. Staying is already a form of courage.]]></content:encoded>
+<excerpt:encoded><![CDATA[A gentle letter for returning to ordinary life after difficult news.]]></excerpt:encoded>
+<wp:post_id>113</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[a-note-for-the-day-after-bad-news]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[letters]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Care]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>To the Book That Found Me Late</title>
+<link>http://songhai-lane.local/to-the-book-that-found-me-late</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=letters&amp;p=114</guid>
+<description></description>
+<content:encoded><![CDATA[Dear book,
+
+I am glad I did not read you earlier. I would have rushed through your pages collecting clever lines and missing the ache beneath them.
+
+You arrived after I had learned enough silence to hear you. You gave names to feelings I had been carrying without handles. You did not change my life in a thunderclap. You changed the room I was standing in.
+
+Some books wait for us. Thank you for waiting.]]></content:encoded>
+<excerpt:encoded><![CDATA[A love letter to the books that arrive exactly when we are ready for them.]]></excerpt:encoded>
+<wp:post_id>114</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[to-the-book-that-found-me-late]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[letters]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Books]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>The Window That Held the Afternoon</title>
+<link>http://songhai-lane.local/the-window-that-held-the-afternoon</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=image_stories&amp;p=115</guid>
+<description></description>
+<content:encoded><![CDATA[The photograph began with light and almost nothing else. A window, a desk, a cup left too close to the edge, and the kind of afternoon that asks people to lower their voices.
+
+What makes the image work is not decoration. It is restraint. The room feels recently occupied, as if someone has stepped away only for a moment and left their attention behind.
+
+This is the beauty of quiet interiors: they do not tell us what happened. They give us enough space to remember our own version.]]></content:encoded>
+<excerpt:encoded><![CDATA[A visual story about afternoon light, a quiet room, and the feeling of pause.]]></excerpt:encoded>
+<wp:post_id>115</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[the-window-that-held-the-afternoon]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[image_stories]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Photography]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Market Colors Before Noon</title>
+<link>http://songhai-lane.local/market-colors-before-noon</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=image_stories&amp;p=116</guid>
+<description></description>
+<content:encoded><![CDATA[Before noon, the market is all arrangement. Tomatoes stacked into small red hills, peppers shining like polished warnings, greens bundled with the confidence of people who know their work matters.
+
+The image holds more than produce. It holds exchange, routine, argument, laughter, and the practiced hands that make abundance visible.
+
+A market photograph succeeds when it lets color remain useful. Here, beauty is not separate from labor. It is how labor announces itself.]]></content:encoded>
+<excerpt:encoded><![CDATA[A visual essay on color, commerce, and the choreography of a morning market.]]></excerpt:encoded>
+<wp:post_id>116</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[market-colors-before-noon]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[image_stories]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Street]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>A Road Between Two Rains</title>
+<link>http://songhai-lane.local/a-road-between-two-rains</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=image_stories&amp;p=117</guid>
+<description></description>
+<content:encoded><![CDATA[The road is wet but the sky has not finished speaking. Somewhere behind the hills, another rain is gathering itself.
+
+What draws the eye is the middle distance: the place where the road bends out of certainty. Landscape photography often works like this. It gives the viewer a direction, then refuses to explain the destination.
+
+Between two rains, everything looks newly possible. Even the road seems less like an object than an invitation.]]></content:encoded>
+<excerpt:encoded><![CDATA[A landscape image story about movement, weather, and roads that seem to wait.]]></excerpt:encoded>
+<wp:post_id>117</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[a-road-between-two-rains]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[image_stories]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Landscape]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Portrait of Hands at Work</title>
+<link>http://songhai-lane.local/portrait-of-hands-at-work</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=image_stories&amp;p=118</guid>
+<description></description>
+<content:encoded><![CDATA[The face is outside the frame, but the portrait is complete. Hands can tell a life without needing permission from expression.
+
+In this image, the fingers are not posed. They are busy with knowledge. The small tension in the wrist, the dust near the nail, the angle of concentration all point toward a practiced intimacy with work.
+
+A good portrait does not always need eyes. Sometimes attention itself is the subject.]]></content:encoded>
+<excerpt:encoded><![CDATA[A visual story about craft, patience, and the eloquence of working hands.]]></excerpt:encoded>
+<wp:post_id>118</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[portrait-of-hands-at-work]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[image_stories]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Portrait]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1499744937866-d7e566a20a61?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Blue Hour on the Rooftop</title>
+<link>http://songhai-lane.local/blue-hour-on-the-rooftop</link>
+<pubDate>Sun, 21 Jun 2026 21:29:13 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">http://songhai-lane.local/?post_type=image_stories&amp;p=119</guid>
+<description></description>
+<content:encoded><![CDATA[Blue hour softens the city without hiding it. The hard lines of rooftops remain, but the evening gives them a gentler vocabulary.
+
+From above, the city looks less hurried. Water tanks become silhouettes. Windows begin to glow one by one. The day does not end all at once; it leaves in small illuminated agreements.
+
+This image understands transition. It catches the moment when the city is still awake but no longer rushing to prove it.]]></content:encoded>
+<excerpt:encoded><![CDATA[An urban image story about rooftops, evening light, and the city becoming quieter.]]></excerpt:encoded>
+<wp:post_id>119</wp:post_id>
+<wp:post_date><![CDATA[2026-06-21 12:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-06-21 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[blue-hour-on-the-rooftop]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[image_stories]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[subcategory]]></wp:meta_key><wp:meta_value><![CDATA[Urban]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[views]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[likes]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[featured_image_url]]></wp:meta_key><wp:meta_value><![CDATA[https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200&q=80]]></wp:meta_value></wp:postmeta>
+</item>
+</channel>
+</rss>

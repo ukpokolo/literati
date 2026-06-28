@@ -1,0 +1,5 @@
+post_type,title,slug,content,excerpt,subcategory,featured_image
+journals,Test Journal,test-journal,"Full journal text here","Short excerpt","Personal","https://example.com/image.jpg"
+poems,Test Poem,test-poem,"Poem text here","Short excerpt","Free Verse","https://example.com/image.jpg"
+letters,Test Letter,test-letter,"Letter text here","Short excerpt","Personal","https://example.com/image.jpg"
+image_stories,Test Image Story,test-image-story,"Caption/story text here","Short excerpt","Photography","https://example.com/image.jpg"

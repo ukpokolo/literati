@@ -1,0 +1,75 @@
+"use client";
+import { useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import type { Post } from "@/types";
+import { postHref } from "@/lib/utils";
+
+interface CategoryHeroSliderProps {
+  posts: Post[];
+}
+
+export default function CategoryHeroSlider({ posts }: CategoryHeroSliderProps) {
+  const [current, setCurrent] = useState(0);
+  const post = posts[current];
+
+  const prev = () => setCurrent((c) => (c === 0 ? posts.length - 1 : c - 1));
+  const next = () => setCurrent((c) => (c === posts.length - 1 ? 0 : c + 1));
+
+  if (!post) return null;
+
+  return (
+    <div className="relative w-full aspect-[16/6] overflow-hidden rounded-sm">
+      <Image
+        src={post.coverImage}
+        alt={post.title}
+        fill
+        priority
+        className="object-cover"
+        sizes="100vw"
+      />
+      {/* Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+
+      {/* Content */}
+      <div className="absolute bottom-8 left-8 right-24 text-white">
+        <div className="flex items-center gap-3 mb-2">
+          <span className="text-gold text-xl" aria-hidden>✳</span>
+          <h2 className="font-serif font-black text-2xl md:text-3xl uppercase tracking-wide">
+            {post.title}
+          </h2>
+        </div>
+        <p className="text-sm font-sans uppercase tracking-widest opacity-80">
+          {post.author.name}{" "}
+          <span className="text-gold mx-2" aria-hidden>✳</span>{" "}
+          {post.publishedAt}
+        </p>
+        <Link
+          href={postHref(post.category, post.slug)}
+          className="sr-only"
+        >
+          Read {post.title}
+        </Link>
+      </div>
+
+      {/* Controls */}
+      <div className="absolute bottom-8 right-8 flex gap-2">
+        <button
+          onClick={prev}
+          aria-label="Previous slide"
+          className="w-8 h-8 border border-white/60 flex items-center justify-center text-white hover:bg-white/20 transition-colors"
+        >
+          <ChevronLeft size={16} />
+        </button>
+        <button
+          onClick={next}
+          aria-label="Next slide"
+          className="w-8 h-8 border border-white/60 flex items-center justify-center text-white hover:bg-white/20 transition-colors"
+        >
+          <ChevronRight size={16} />
+        </button>
+      </div>
+    </div>
+  );
+}
