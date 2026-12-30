@@ -17,7 +17,7 @@ export default function ScrollToTop() {
     <button
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       aria-label="Back to top"
-      className="fixed bottom-6 right-6 z-40 w-10 h-10 bg-ink text-white flex items-center justify-center hover:bg-ink-muted transition-colors shadow-md"
+      className="fixed bottom-6 right-6 z-40 w-10 h-10 bg-ink text-cream flex items-center justify-center hover:bg-ink-muted transition-colors shadow-md"
     >
       <ChevronUp size={18} />
     </button>

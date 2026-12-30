@@ -49,7 +49,7 @@ export default function SubmissionsPage() {
               <a
                 key={label}
                 href={`#${label.toLowerCase()}`}
-                className="inline-flex items-center gap-1.5 border border-ink bg-ink text-white text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink-muted transition-colors"
+                className="inline-flex items-center gap-1.5 border border-ink bg-ink text-cream text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink-muted transition-colors"
               >
                 {label} <ArrowUpRight size={12} />
               </a>
@@ -142,7 +142,7 @@ export default function SubmissionsPage() {
           </p>
           <a
             href="mailto:submissions@literati.com.ng"
-            className="inline-flex items-center gap-2 bg-ink text-white text-xs font-sans font-bold uppercase tracking-widest px-8 py-4 hover:bg-ink-muted transition-colors"
+            className="inline-flex items-center gap-2 bg-ink text-cream text-xs font-sans font-bold uppercase tracking-widest px-8 py-4 hover:bg-ink-muted transition-colors"
           >
             Submit Your Work
           </a>

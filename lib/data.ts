@@ -15,7 +15,7 @@ const POETRY_IMGS = [
 ];
 const LETTER_IMGS = [
   "https://images.unsplash.com/photo-1553729784-e91953dec042?w=600&q=80",
-  "https://images.unsplash.com/photo-1467632499275-7a693a761056?w=600&q=80",
+  "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600&q=80",
   "https://images.unsplash.com/photo-1512314889357-e157c22f938d?w=600&q=80",
 ];
 const IMAGE_IMGS = [

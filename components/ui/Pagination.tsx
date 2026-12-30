@@ -24,7 +24,7 @@ export default function Pagination({
           "border border-border text-xs font-sans font-semibold uppercase tracking-widest px-4 py-2 transition-colors",
           currentPage === 1
             ? "opacity-40 cursor-not-allowed"
-            : "hover:bg-ink hover:text-white hover:border-ink"
+            : "hover:bg-ink hover:text-cream hover:border-ink"
         )}
         aria-label="Previous page"
       >
@@ -41,8 +41,8 @@ export default function Pagination({
           className={cn(
             "w-9 h-9 text-xs font-sans font-semibold border transition-colors",
             p === currentPage
-              ? "bg-ink text-white border-ink"
-              : "border-border hover:border-ink hover:bg-ink hover:text-white"
+              ? "bg-ink text-cream border-ink"
+              : "border-border hover:border-ink hover:bg-ink hover:text-cream"
           )}
         >
           {p}
@@ -56,7 +56,7 @@ export default function Pagination({
           "border border-border text-xs font-sans font-semibold uppercase tracking-widest px-4 py-2 transition-colors",
           currentPage === totalPages
             ? "opacity-40 cursor-not-allowed"
-            : "hover:bg-ink hover:text-white hover:border-ink"
+            : "hover:bg-ink hover:text-cream hover:border-ink"
         )}
         aria-label="Next page"
       >

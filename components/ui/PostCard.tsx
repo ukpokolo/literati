@@ -143,7 +143,7 @@ export default function PostCard({
 
         <Link
           href={href}
-          className="mt-2 inline-flex items-center gap-1.5 border border-ink text-xs font-sans font-semibold uppercase tracking-widest px-4 py-2 self-start hover:bg-ink hover:text-white transition-colors duration-200"
+          className="mt-2 inline-flex items-center gap-1.5 border border-ink text-xs font-sans font-semibold uppercase tracking-widest px-4 py-2 self-start hover:bg-ink hover:text-cream transition-colors duration-200"
         >
           {actionLabel} <ArrowUpRight size={12} />
         </Link>

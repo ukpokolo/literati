@@ -117,14 +117,14 @@ export default function AboutPage() {
                     sizes="(max-width: 768px) 100vw, 33vw"
                   />
                   {/* Name overlay */}
-                  <div className="absolute bottom-0 left-0 right-0 bg-ink/80 px-4 py-2 flex items-center gap-2">
+                  <div className="absolute bottom-0 left-0 right-0 bg-night/80 px-4 py-2 flex items-center gap-2">
                     <Sparkle className="text-gold text-xs" />
                     <span className="text-white text-xs font-sans font-semibold">
                       {member.name}
                     </span>
                   </div>
                   {/* Number */}
-                  <div className="absolute top-3 left-3 bg-ink text-white text-xs font-sans font-bold px-2 py-1">
+                  <div className="absolute top-3 left-3 bg-night text-white text-xs font-sans font-bold px-2 py-1">
                     {member.number}
                   </div>
                 </div>

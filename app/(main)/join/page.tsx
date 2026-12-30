@@ -57,7 +57,7 @@ function JobCard({ job }: { job: JobOpening }) {
       <div className="flex justify-end pt-2">
         <a
           href="mailto:jobs@literati.com.ng"
-          className="inline-flex items-center gap-1.5 border border-ink text-xs font-sans font-bold uppercase tracking-widest px-5 py-2.5 hover:bg-ink hover:text-white transition-colors"
+          className="inline-flex items-center gap-1.5 border border-ink text-xs font-sans font-bold uppercase tracking-widest px-5 py-2.5 hover:bg-ink hover:text-cream transition-colors"
         >
           Apply for this position <ArrowUpRight size={12} />
         </a>
@@ -92,13 +92,13 @@ export default function JoinPage() {
           <div className="flex flex-wrap gap-3">
             <a
               href="#opportunities"
-              className="inline-flex items-center gap-1.5 border border-ink text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink hover:text-white transition-colors"
+              className="inline-flex items-center gap-1.5 border border-ink text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink hover:text-cream transition-colors"
             >
               Explore Opportunities <ArrowUpRight size={12} />
             </a>
             <a
               href="/contact"
-              className="inline-flex items-center gap-1.5 bg-ink text-white text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink-muted transition-colors"
+              className="inline-flex items-center gap-1.5 bg-ink text-cream text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink-muted transition-colors"
             >
               Contact Us
             </a>

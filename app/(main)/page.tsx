@@ -54,7 +54,7 @@ export default async function HomePage() {
         <div className="flex justify-center mb-10">
           <Link
             href="/subscribe"
-            className="inline-flex items-center gap-2 bg-ink text-white text-xs font-sans font-bold uppercase tracking-widest px-6 py-3 hover:bg-ink-muted transition-colors"
+            className="inline-flex items-center gap-2 bg-ink text-cream text-xs font-sans font-bold uppercase tracking-widest px-6 py-3 hover:bg-ink-muted transition-colors"
           >
             Subscribe
           </Link>
@@ -166,7 +166,7 @@ export default async function HomePage() {
 
       {/* ── Newsletter Banner ─────────────────────────────────── */}
       <section
-        className="bg-ink py-16 px-4 relative overflow-hidden"
+        className="bg-night py-16 px-4 relative overflow-hidden"
         aria-labelledby="newsletter-heading"
       >
         {/* Faint watermark */}
@@ -229,7 +229,7 @@ export default async function HomePage() {
 
             <Link
               href="/journals"
-              className="inline-flex items-center gap-2 border border-ink text-xs font-sans font-semibold uppercase tracking-widest px-5 py-3 hover:bg-ink hover:text-white transition-colors mt-4"
+              className="inline-flex items-center gap-2 border border-ink text-xs font-sans font-semibold uppercase tracking-widest px-5 py-3 hover:bg-ink hover:text-cream transition-colors mt-4"
             >
               Browse all articles <ArrowUpRight size={12} />
             </Link>

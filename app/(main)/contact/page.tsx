@@ -82,7 +82,7 @@ export default function ContactPage() {
                   onChange={handleChange}
                   placeholder="Your Name"
                   required
-                  className="w-full border border-border px-4 py-3 text-sm font-sans text-ink placeholder:text-ink-light bg-white focus:outline-none focus:border-gold transition-colors"
+                  className="w-full border border-border px-4 py-3 text-sm font-sans text-ink placeholder:text-ink-light bg-surface focus:outline-none focus:border-gold transition-colors"
                 />
               </div>
               <div>
@@ -95,7 +95,7 @@ export default function ContactPage() {
                   onChange={handleChange}
                   placeholder="Your Email"
                   required
-                  className="w-full border border-border px-4 py-3 text-sm font-sans text-ink placeholder:text-ink-light bg-white focus:outline-none focus:border-gold transition-colors"
+                  className="w-full border border-border px-4 py-3 text-sm font-sans text-ink placeholder:text-ink-light bg-surface focus:outline-none focus:border-gold transition-colors"
                 />
               </div>
               <div>
@@ -108,12 +108,12 @@ export default function ContactPage() {
                   placeholder="Your Message"
                   required
                   rows={6}
-                  className="w-full border border-border px-4 py-3 text-sm font-sans text-ink placeholder:text-ink-light bg-white focus:outline-none focus:border-gold transition-colors resize-none"
+                  className="w-full border border-border px-4 py-3 text-sm font-sans text-ink placeholder:text-ink-light bg-surface focus:outline-none focus:border-gold transition-colors resize-none"
                 />
               </div>
               <button
                 type="submit"
-                className="bg-ink text-white text-xs font-sans font-bold uppercase tracking-widest px-8 py-3 hover:bg-ink-muted transition-colors"
+                className="bg-ink text-cream text-xs font-sans font-bold uppercase tracking-widest px-8 py-3 hover:bg-ink-muted transition-colors"
               >
                 Open in email app
               </button>

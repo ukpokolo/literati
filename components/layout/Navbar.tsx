@@ -5,6 +5,7 @@ import Form from "next/form";
 import { usePathname } from "next/navigation";
 import { Search, X, Menu } from "lucide-react";
 import { cn } from "@/lib/utils";
+import ThemeToggle from "@/components/ui/ThemeToggle";
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },
@@ -39,7 +40,7 @@ export default function Navbar() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-50 border-b border-white/50 backdrop-blur-xl backdrop-saturate-150 transition-[background-color,box-shadow]",
+        "sticky top-0 z-50 border-b border-border/50 backdrop-blur-xl backdrop-saturate-150 transition-[background-color,box-shadow]",
         // Glass: more opaque with the menu open, so the links stay readable
         mobileOpen ? "bg-cream/90" : "bg-cream/60",
         scrolled && "shadow-[0_4px_30px_rgba(26,26,26,0.08)]"
@@ -94,11 +95,13 @@ export default function Navbar() {
               {searchOpen ? <X size={16} /> : <Search size={16} />}
             </button>
 
+            <ThemeToggle />
+
             {/* Desktop auth */}
             <div className="hidden sm:flex items-center gap-2">
               <Link
                 href="/subscribe"
-                className="text-xs font-sans font-semibold text-white bg-ink uppercase tracking-widest px-4 py-2 hover:bg-ink-muted transition-colors"
+                className="text-xs font-sans font-semibold text-cream bg-ink uppercase tracking-widest px-4 py-2 hover:bg-ink-muted transition-colors"
               >
                 Subscribe
               </Link>
@@ -158,7 +161,7 @@ export default function Navbar() {
             <li className="pt-3 flex gap-2">
               <Link
                 href="/subscribe"
-                className="text-xs font-sans font-semibold text-white bg-ink uppercase tracking-widest px-4 py-2"
+                className="text-xs font-sans font-semibold text-cream bg-ink uppercase tracking-widest px-4 py-2"
               >
                 Subscribe
               </Link>

@@ -41,14 +41,14 @@ export default function NewsletterForm({ variant = "dark", className }: Newslett
           "flex-1 min-w-0 px-4 py-3 text-sm font-sans border focus:outline-none focus:ring-1 focus:ring-gold",
           isDark
             ? "bg-white/10 border-white/30 text-white placeholder:text-white/50"
-            : "bg-white border-border text-ink placeholder:text-ink-light"
+            : "bg-surface border-border text-ink placeholder:text-ink-light"
         )}
       />
       <button
         type="submit"
         className={cn(
           "px-5 py-3 text-xs font-sans font-bold uppercase tracking-widest transition-colors shrink-0",
-          isDark ? "bg-white text-ink hover:bg-cream" : "bg-ink text-white hover:bg-ink-muted"
+          isDark ? "bg-white text-night hover:bg-white/90" : "bg-ink text-cream hover:bg-ink-muted"
         )}
       >
         Subscribe

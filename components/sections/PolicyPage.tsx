@@ -85,7 +85,7 @@ export default function PolicyPage({
               <Link
                 key={label}
                 href={href}
-                className="inline-flex items-center gap-1.5 border border-border text-xs font-sans font-bold uppercase tracking-widest px-5 py-2.5 hover:border-ink hover:bg-ink hover:text-white transition-colors"
+                className="inline-flex items-center gap-1.5 border border-border text-xs font-sans font-bold uppercase tracking-widest px-5 py-2.5 hover:border-ink hover:bg-ink hover:text-cream transition-colors"
               >
                 {label} <ArrowUpRight size={12} />
               </Link>

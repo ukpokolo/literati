@@ -38,11 +38,11 @@ export default async function SearchPage({ searchParams }: Props) {
             required
             maxLength={100}
             placeholder="Search articles…"
-            className="flex-1 min-w-0 px-4 py-3 text-sm font-sans bg-white text-ink placeholder:text-ink-light focus:outline-none"
+            className="flex-1 min-w-0 px-4 py-3 text-sm font-sans bg-surface text-ink placeholder:text-ink-light focus:outline-none"
           />
           <button
             type="submit"
-            className="bg-ink text-white text-xs font-sans font-bold uppercase tracking-widest px-5 hover:bg-ink-muted transition-colors"
+            className="bg-ink text-cream text-xs font-sans font-bold uppercase tracking-widest px-5 hover:bg-ink-muted transition-colors"
           >
             Search
           </button>

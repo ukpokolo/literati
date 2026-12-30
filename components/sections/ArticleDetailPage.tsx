@@ -151,7 +151,7 @@ export default function ArticleDetailPage({
             </h2>
             <Link
               href={categoryHref(post.category)}
-              className="flex items-center gap-1 text-xs font-sans font-semibold uppercase tracking-widest text-ink border border-ink px-4 py-2 hover:bg-ink hover:text-white transition-colors"
+              className="flex items-center gap-1 text-xs font-sans font-semibold uppercase tracking-widest text-ink border border-ink px-4 py-2 hover:bg-ink hover:text-cream transition-colors"
             >
               Read More <ArrowUpRight size={12} />
             </Link>
