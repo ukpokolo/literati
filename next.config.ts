@@ -1,14 +1,5 @@
 import type { NextConfig } from "next";
 
-const isDev = process.env.NODE_ENV === "development";
-
-// Lets images uploaded to the configured WordPress site load.
-const wpUrl = new URL(
-  process.env.WP_GRAPHQL_URL ??
-    process.env.NEXT_PUBLIC_WP_GRAPHQL_URL ??
-    "http://localhost/graphql"
-);
-
 const SECURITY_HEADERS = [
   { key: "X-DNS-Prefetch-Control", value: "on" },
   { key: "X-Frame-Options", value: "SAMEORIGIN" },
@@ -25,8 +16,8 @@ const SECURITY_HEADERS = [
       "script-src 'self' 'unsafe-eval' 'unsafe-inline'",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com",
-      `img-src 'self' data: blob: https://images.unsplash.com https://plus.unsplash.com https://secure.gravatar.com http://songhai-lane.local ${wpUrl.origin}`,
-      "connect-src 'self' http://songhai-lane.local",
+      "img-src 'self' data: blob: https://images.unsplash.com https://plus.unsplash.com https://*.gravatar.com https://*.wordpress.com https://*.wp.com",
+      "connect-src 'self'",
       "frame-ancestors 'none'",
     ].join("; "),
   },
@@ -41,14 +32,10 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },
       { protocol: "https", hostname: "plus.unsplash.com" },
-      { protocol: "https", hostname: "secure.gravatar.com" },
-      { protocol: "http", hostname: "songhai-lane.local" },
-      {
-        protocol: wpUrl.protocol === "https:" ? "https" : "http",
-        hostname: wpUrl.hostname,
-      },
+      { protocol: "https", hostname: "**.gravatar.com" },
+      { protocol: "https", hostname: "**.wordpress.com" },
+      { protocol: "https", hostname: "**.wp.com" },
     ],
-    dangerouslyAllowLocalIP: isDev,
     formats: ["image/avif", "image/webp"],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
   },
