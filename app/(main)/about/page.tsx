@@ -4,6 +4,7 @@ import { Rocket, Lightbulb } from "lucide-react";
 import BackLink from "@/components/ui/BackLink";
 import CityScapeDecoration from "@/components/ui/CityScapeDecoration";
 import { TEAM_MEMBERS } from "@/lib/data";
+import Sparkle from "@/components/ui/Sparkle";
 
 export const metadata: Metadata = { title: "Who We Are" };
 
@@ -38,7 +39,7 @@ export default function AboutPage() {
         <section aria-labelledby="about-heading">
           <h1 id="about-heading" className="font-serif font-black leading-tight mb-6"
             style={{ fontSize: "clamp(3rem, 8vw, 6rem)" }}>
-            <span aria-hidden className="text-gold mr-3">✳</span>
+            <Sparkle className="text-gold mr-3" />
             <span className="text-gold">WHO</span>{" "}
             <span className="text-ink">WE ARE</span>
           </h1>
@@ -46,7 +47,7 @@ export default function AboutPage() {
             At Literati, we are passionate about celebrating the art of storytelling and the power of
             words. Our platform is dedicated to sharing insightful articles, creative writing, book
             reviews, and literary discussions that inspire and engage readers from all walks of life.
-            Whether you're a seasoned bibliophile or a casual reader, Literati is your go-to space for
+            Whether you&apos;re a seasoned bibliophile or a casual reader, Literati is your go-to space for
             discovering new ideas and exploring diverse perspectives.
           </p>
         </section>
@@ -88,7 +89,7 @@ export default function AboutPage() {
 
           <div className="mb-10">
             <div className="flex items-center gap-3 mb-2">
-              <span aria-hidden className="text-gold text-2xl">✳</span>
+              <Sparkle className="text-gold text-2xl" />
               <h2
                 id="team-heading"
                 className="font-serif font-black text-3xl md:text-4xl text-ink uppercase"
@@ -116,14 +117,14 @@ export default function AboutPage() {
                     sizes="(max-width: 768px) 100vw, 33vw"
                   />
                   {/* Name overlay */}
-                  <div className="absolute bottom-0 left-0 right-0 bg-ink/80 px-4 py-2 flex items-center gap-2">
-                    <span aria-hidden className="text-gold text-xs">✳</span>
+                  <div className="absolute bottom-0 left-0 right-0 bg-night/80 px-4 py-2 flex items-center gap-2">
+                    <Sparkle className="text-gold text-xs" />
                     <span className="text-white text-xs font-sans font-semibold">
                       {member.name}
                     </span>
                   </div>
                   {/* Number */}
-                  <div className="absolute top-3 left-3 bg-ink text-white text-xs font-sans font-bold px-2 py-1">
+                  <div className="absolute top-3 left-3 bg-night text-white text-xs font-sans font-bold px-2 py-1">
                     {member.number}
                   </div>
                 </div>

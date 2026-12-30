@@ -20,7 +20,7 @@ export default function FilterTabs({ active, onChange }: FilterTabsProps) {
           className={cn(
             "px-4 py-2 text-xs font-sans font-semibold uppercase tracking-widest border transition-colors",
             active === sub
-              ? "bg-ink text-white border-ink"
+              ? "bg-ink text-cream border-ink"
               : "border-border text-ink-muted hover:border-ink hover:text-ink"
           )}
         >

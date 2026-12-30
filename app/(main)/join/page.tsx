@@ -4,6 +4,7 @@ import BackLink from "@/components/ui/BackLink";
 import CityScapeDecoration from "@/components/ui/CityScapeDecoration";
 import { JOB_OPENINGS } from "@/lib/data";
 import type { JobOpening } from "@/types";
+import Sparkle from "@/components/ui/Sparkle";
 
 export const metadata: Metadata = { title: "Join Our Team" };
 
@@ -56,7 +57,7 @@ function JobCard({ job }: { job: JobOpening }) {
       <div className="flex justify-end pt-2">
         <a
           href="mailto:jobs@literati.com.ng"
-          className="inline-flex items-center gap-1.5 border border-ink text-xs font-sans font-bold uppercase tracking-widest px-5 py-2.5 hover:bg-ink hover:text-white transition-colors"
+          className="inline-flex items-center gap-1.5 border border-ink text-xs font-sans font-bold uppercase tracking-widest px-5 py-2.5 hover:bg-ink hover:text-cream transition-colors"
         >
           Apply for this position <ArrowUpRight size={12} />
         </a>
@@ -78,12 +79,12 @@ export default function JoinPage() {
             className="font-serif font-black leading-tight mb-6"
             style={{ fontSize: "clamp(2rem, 6vw, 4.5rem)" }}
           >
-            <span aria-hidden className="text-gold mr-3">✳</span>
+            <Sparkle className="text-gold mr-3" />
             <span className="text-gold">WHY</span>{" "}
             <span className="text-ink">JOIN LITERATI</span>
           </h1>
           <p className="max-w-2xl text-sm font-sans text-ink-muted leading-relaxed mb-8">
-            At Literati, we're building more than just a literary magazine — we're cultivating a
+            At Literati, we&apos;re building more than just a literary magazine — we&apos;re cultivating a
             community where creativity, critical thinking, and cultural engagement flourish. Our
             team members are passionate about literature and committed to elevating diverse voices
             and innovative writing. We value collaboration, inclusivity, and fresh perspectives.
@@ -91,13 +92,13 @@ export default function JoinPage() {
           <div className="flex flex-wrap gap-3">
             <a
               href="#opportunities"
-              className="inline-flex items-center gap-1.5 border border-ink text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink hover:text-white transition-colors"
+              className="inline-flex items-center gap-1.5 border border-ink text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink hover:text-cream transition-colors"
             >
               Explore Opportunities <ArrowUpRight size={12} />
             </a>
             <a
               href="/contact"
-              className="inline-flex items-center gap-1.5 bg-ink text-white text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink-muted transition-colors"
+              className="inline-flex items-center gap-1.5 bg-ink text-cream text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink-muted transition-colors"
             >
               Contact Us
             </a>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import NewsletterForm from "@/components/ui/NewsletterForm";
 import BackLink from "@/components/ui/BackLink";
+import Sparkle from "@/components/ui/Sparkle";
 
 export const metadata: Metadata = { title: "Subscribe" };
 
@@ -32,7 +33,7 @@ export default function SubscribePage() {
         <ul className="space-y-3">
           {BENEFITS.map((b) => (
             <li key={b} className="flex gap-3 text-sm font-sans text-ink-muted leading-relaxed">
-              <span aria-hidden className="text-gold shrink-0">✳</span>
+              <Sparkle className="text-gold shrink-0" />
               {b}
             </li>
           ))}

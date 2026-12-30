@@ -20,7 +20,7 @@ export default async function ImageDetailPage({ params }: Props) {
   const post = await fetchPostBySlug(slug, "images");
   if (!post) notFound();
 
-  const related = (await fetchPostsByCategory("images", 1, 4)).filter(
+  const related = (await fetchPostsByCategory("images", 4)).filter(
     (p) => p.id !== post.id
   );
 

@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 @theme {
   --color-cream: #FAF7F2;
   --color-cream-dark: #F2EDE4;
@@ -9,9 +11,26 @@
   --color-ink-muted: #4A4A4A;
   --color-ink-light: #6B6B6B;
   --color-border: #E0D8CC;
+  --color-surface: #FFFFFF; /* form fields */
+  --color-night: #1A1A1A;   /* panels that are dark in both themes */
 
   --font-serif: "Playfair Display", Georgia, serif;
   --font-sans: "Inter", system-ui, sans-serif;
+}
+
+/* Dark theme: the same names, so every component follows along. "ink" stays
+   the text colour and "cream" the page, so buttons invert by themselves. */
+:root { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-cream: #141311;
+  --color-cream-dark: #1C1A17;
+  --color-ink: #F2EDE4;
+  --color-ink-muted: #CBC5BA;
+  --color-ink-light: #9E978C;
+  --color-border: #38332C;
+  --color-surface: #1F1D1A;
+  --color-night: #0B0A09;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -19,14 +38,18 @@
 html { scroll-behavior: smooth; }
 
 body {
-  background-color: #FAF7F2;
-  color: #1A1A1A;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
   font-family: "Inter", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
 .font-serif { font-family: "Playfair Display", Georgia, serif; }
 .font-sans  { font-family: "Inter", system-ui, sans-serif; }
+
+/* Decorative shapes hang off the page edge; don't let them widen the page.
+   "clip" rather than "hidden" keeps the sticky header working. */
+main { overflow-x: clip; }
 
 /* Dotted decorative pattern */
 .dot-grid {
@@ -41,15 +64,45 @@ body {
 }
 
 ::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #FAF7F2; }
+::-webkit-scrollbar-track { background: var(--color-cream); }
 ::-webkit-scrollbar-thumb { background: #C9A84C; border-radius: 3px; }
 
 .prose-literati {
   line-height: 1.8;
   font-size: 1.0625rem;
-  color: #4A4A4A;
+  color: var(--color-ink-muted);
 }
 .prose-literati p + p { margin-top: 1.25em; }
+
+/* Article bodies come from WordPress as plain HTML, so style the elements
+   here. :where() keeps these weaker than classes used elsewhere. */
+.prose-literati { overflow-wrap: break-word; }
+.prose-literati > :where(* + *) { margin-top: 1.25em; }
+.prose-literati :where(h1, h2, h3, h4, h5, h6) {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.3;
+}
+.prose-literati :where(h1, h2) { font-size: 1.5em; }
+.prose-literati :where(h3) { font-size: 1.25em; }
+.prose-literati > :where(h1, h2, h3, h4) { margin-top: 2em; }
+.prose-literati :where(a) { color: var(--color-ink); text-decoration: underline; text-decoration-color: #C9A84C; }
+.prose-literati :where(ul) { list-style: disc; padding-left: 1.5em; }
+.prose-literati :where(ol) { list-style: decimal; padding-left: 1.5em; }
+.prose-literati :where(blockquote) { border-left: 3px solid #C9A84C; padding-left: 1.25em; font-style: italic; }
+.prose-literati :where(img) { max-width: 100%; height: auto; margin-inline: auto; }
+.prose-literati :where(figcaption) { font-size: 0.85em; text-align: center; color: var(--color-ink-light); margin-top: 0.5em; }
+/* WordPress verse and preformatted blocks: keep the poet's line breaks. */
+.prose-literati :where(pre) { white-space: pre-wrap; font-family: inherit; }
+.prose-literati :where(hr) { border-color: var(--color-border); }
+.prose-literati :where(table) { display: block; overflow-x: auto; border-collapse: collapse; }
+.prose-literati :where(th, td) { border: 1px solid var(--color-border); padding: 0.4em 0.75em; }
+.prose-literati .has-text-align-center { text-align: center; }
+.prose-literati .has-text-align-right { text-align: right; }
+.prose-literati .alignleft { float: left; margin: 0 1.25em 1em 0; }
+.prose-literati .alignright { float: right; margin: 0 0 1em 1.25em; }
+.prose-literati::after { content: ""; display: block; clear: both; }
 
 .category-badge {
   display: inline-flex;
@@ -77,5 +130,5 @@ body {
   left: 0;
   width: 100%;
   height: 2px;
-  background-color: #1A1A1A;
+  background-color: var(--color-ink);
 }

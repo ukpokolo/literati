@@ -20,9 +20,9 @@ interface ButtonProps {
 
 const variants: Record<Variant, string> = {
   primary:
-    "bg-ink text-white hover:bg-ink-muted active:scale-[0.98]",
+    "bg-ink text-cream hover:bg-ink-muted active:scale-[0.98]",
   outline:
-    "border border-ink text-ink bg-transparent hover:bg-ink hover:text-white active:scale-[0.98]",
+    "border border-ink text-ink bg-transparent hover:bg-ink hover:text-cream active:scale-[0.98]",
   ghost:
     "text-ink hover:underline underline-offset-4 bg-transparent",
 };

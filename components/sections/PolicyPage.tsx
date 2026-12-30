@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import BackLink from "@/components/ui/BackLink";
 import CityScapeDecoration from "@/components/ui/CityScapeDecoration";
+import Sparkle from "@/components/ui/Sparkle";
 
 export interface PolicySection {
   heading: string;
@@ -39,12 +40,12 @@ export default function PolicyPage({
             className="font-serif font-black leading-tight mb-4"
             style={{ fontSize: "clamp(2.5rem, 7vw, 5rem)" }}
           >
-            <span aria-hidden className="text-gold mr-3">✳</span>
+            <Sparkle className="text-gold mr-3" />
             <span className="text-gold">{accentWord}</span>{" "}
             <span className="text-ink">{titleWithoutAccent}</span>
           </h1>
           <p className="text-xs font-sans font-semibold uppercase tracking-widest text-ink-light mb-6 flex items-center gap-2">
-            Last Updated <span aria-hidden className="text-gold">✳</span> {lastUpdated}
+            Last Updated <Sparkle className="text-gold" /> {lastUpdated}
           </p>
           <p className="max-w-2xl text-sm font-sans text-ink-muted leading-relaxed">{intro}</p>
         </section>
@@ -84,7 +85,7 @@ export default function PolicyPage({
               <Link
                 key={label}
                 href={href}
-                className="inline-flex items-center gap-1.5 border border-border text-xs font-sans font-bold uppercase tracking-widest px-5 py-2.5 hover:border-ink hover:bg-ink hover:text-white transition-colors"
+                className="inline-flex items-center gap-1.5 border border-border text-xs font-sans font-bold uppercase tracking-widest px-5 py-2.5 hover:border-ink hover:bg-ink hover:text-cream transition-colors"
               >
                 {label} <ArrowUpRight size={12} />
               </Link>

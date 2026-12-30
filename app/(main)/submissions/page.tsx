@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import BackLink from "@/components/ui/BackLink";
 import CityScapeDecoration from "@/components/ui/CityScapeDecoration";
 import { SUBMISSION_TYPES } from "@/lib/data";
+import Sparkle from "@/components/ui/Sparkle";
 
 export const metadata: Metadata = { title: "Submissions — Write With Us" };
 
@@ -27,14 +28,14 @@ export default function SubmissionsPage() {
             className="font-serif font-black leading-tight mb-6"
             style={{ fontSize: "clamp(2.5rem, 7vw, 5.5rem)" }}
           >
-            <span aria-hidden className="text-gold mr-3">✳</span>
+            <Sparkle className="text-gold mr-3" />
             <span className="text-gold">WRITE</span>{" "}
             <span className="text-ink">WITH US</span>
           </h1>
           <div className="max-w-2xl space-y-4 text-sm font-sans text-ink-muted leading-relaxed">
             <p>
               Literati welcomes submissions from writers and artists at all stages of their careers.
-              We're particularly interested in work that pushes boundaries, explores the human
+              We&apos;re particularly interested in work that pushes boundaries, explores the human
               experience in fresh ways, and represents diverse perspectives.
             </p>
             <p>
@@ -48,7 +49,7 @@ export default function SubmissionsPage() {
               <a
                 key={label}
                 href={`#${label.toLowerCase()}`}
-                className="inline-flex items-center gap-1.5 border border-ink bg-ink text-white text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink-muted transition-colors"
+                className="inline-flex items-center gap-1.5 border border-ink bg-ink text-cream text-xs font-sans font-bold uppercase tracking-widest px-5 py-3 hover:bg-ink-muted transition-colors"
               >
                 {label} <ArrowUpRight size={12} />
               </a>
@@ -115,7 +116,7 @@ export default function SubmissionsPage() {
           <ul className="max-w-3xl mx-auto space-y-4">
             {FORMATTING_RULES.map((rule, i) => (
               <li key={i} className="flex gap-3 text-sm font-sans text-ink-muted leading-relaxed">
-                <span aria-hidden className="text-gold shrink-0 mt-0.5">✳</span>
+                <Sparkle className="text-gold shrink-0 mt-0.5" />
                 {rule}
               </li>
             ))}
@@ -128,7 +129,7 @@ export default function SubmissionsPage() {
           aria-labelledby="submit-cta-heading"
         >
           <div className="flex items-center justify-center gap-3 mb-2">
-            <span aria-hidden className="text-gold text-2xl">✳</span>
+            <Sparkle className="text-gold text-2xl" />
             <h2 id="submit-cta-heading" className="font-serif font-black text-2xl text-ink">
               READY TO{" "}
               <span className="text-gold">WRITE WITH US?</span>
@@ -141,7 +142,7 @@ export default function SubmissionsPage() {
           </p>
           <a
             href="mailto:submissions@literati.com.ng"
-            className="inline-flex items-center gap-2 bg-ink text-white text-xs font-sans font-bold uppercase tracking-widest px-8 py-4 hover:bg-ink-muted transition-colors"
+            className="inline-flex items-center gap-2 bg-ink text-cream text-xs font-sans font-bold uppercase tracking-widest px-8 py-4 hover:bg-ink-muted transition-colors"
           >
             Submit Your Work
           </a>

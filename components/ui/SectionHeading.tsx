@@ -1,3 +1,5 @@
+import Sparkle from "@/components/ui/Sparkle";
+
 import { cn } from "@/lib/utils";
 
 interface SectionHeadingProps {
@@ -19,7 +21,7 @@ export default function SectionHeading({
         className
       )}
     >
-      <span aria-hidden className="text-gold text-2xl">✳</span>
+      <Sparkle className="text-gold text-2xl" />
       {children}
     </Tag>
   );

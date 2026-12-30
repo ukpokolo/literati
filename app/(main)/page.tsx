@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import Form from "next/form";
 import { ArrowUpRight, Star } from "lucide-react";
 
 import PostCard from "@/components/ui/PostCard";
@@ -50,18 +51,12 @@ export default async function HomePage() {
         </div>
 
         {/* CTA row */}
-        <div className="flex items-center justify-between mb-10">
+        <div className="flex justify-center mb-10">
           <Link
             href="/subscribe"
-            className="inline-flex items-center gap-2 bg-ink text-white text-xs font-sans font-bold uppercase tracking-widest px-6 py-3 hover:bg-ink-muted transition-colors"
+            className="inline-flex items-center gap-2 bg-ink text-cream text-xs font-sans font-bold uppercase tracking-widest px-6 py-3 hover:bg-ink-muted transition-colors"
           >
             Subscribe
-          </Link>
-          <Link
-            href="/login"
-            className="text-xs font-sans font-semibold text-ink uppercase tracking-widest px-5 py-3 border border-border hover:bg-cream-dark transition-colors"
-          >
-            Login
           </Link>
         </div>
 
@@ -163,7 +158,7 @@ export default async function HomePage() {
 
         {/* Scrollable row */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {allPosts.slice(4, 7).map((post) => (
+          {(allPosts.length > 4 ? allPosts.slice(4, 7) : allPosts).map((post) => (
             <PostCard key={post.id} post={post} variant="compact" />
           ))}
         </div>
@@ -171,7 +166,7 @@ export default async function HomePage() {
 
       {/* ── Newsletter Banner ─────────────────────────────────── */}
       <section
-        className="bg-ink py-16 px-4 relative overflow-hidden"
+        className="bg-night py-16 px-4 relative overflow-hidden"
         aria-labelledby="newsletter-heading"
       >
         {/* Faint watermark */}
@@ -196,14 +191,6 @@ export default async function HomePage() {
               stories, and insights delivered straight to your inbox.
             </p>
             <NewsletterForm variant="dark" className="max-w-sm" />
-          </div>
-          {/* Phone illustration placeholder */}
-          <div className="shrink-0 hidden lg:block">
-            <div className="w-40 h-72 border-4 border-white/20 rounded-3xl flex items-center justify-center">
-              <span className="text-white/20 font-sans text-xs text-center px-4">
-                📱 App Preview
-              </span>
-            </div>
           </div>
         </div>
       </section>
@@ -242,7 +229,7 @@ export default async function HomePage() {
 
             <Link
               href="/journals"
-              className="inline-flex items-center gap-2 border border-ink text-xs font-sans font-semibold uppercase tracking-widest px-5 py-3 hover:bg-ink hover:text-white transition-colors mt-4"
+              className="inline-flex items-center gap-2 border border-ink text-xs font-sans font-semibold uppercase tracking-widest px-5 py-3 hover:bg-ink hover:text-cream transition-colors mt-4"
             >
               Browse all articles <ArrowUpRight size={12} />
             </Link>
@@ -251,18 +238,21 @@ export default async function HomePage() {
           {/* Sidebar */}
           <aside className="space-y-6" aria-label="Sidebar">
             {/* Search */}
-            <form role="search" className="flex border border-border overflow-hidden">
+            <Form action="/search" role="search" className="flex border border-border overflow-hidden">
               <label htmlFor="sidebar-search" className="sr-only">Search articles</label>
               <input
                 id="sidebar-search"
+                name="q"
                 type="search"
+                required
+                maxLength={100}
                 placeholder="Search articles…"
                 className="flex-1 px-4 py-3 text-sm font-sans bg-transparent text-ink placeholder:text-ink-light focus:outline-none"
               />
               <button type="submit" className="px-4 text-ink-muted hover:text-gold transition-colors" aria-label="Submit search">
                 🔍
               </button>
-            </form>
+            </Form>
 
             {/* Brand blurb */}
             <div className="border border-border p-6 space-y-2">

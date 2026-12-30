@@ -1,9 +1,11 @@
 "use client";
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Form from "next/form";
 import { usePathname } from "next/navigation";
 import { Search, X, Menu } from "lucide-react";
 import { cn } from "@/lib/utils";
+import ThemeToggle from "@/components/ui/ThemeToggle";
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },
@@ -19,7 +21,6 @@ export default function Navbar() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const [searchQuery, setSearchQuery] = useState("");
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -29,16 +30,20 @@ export default function Navbar() {
   }, []);
 
   // Close mobile menu on route change
-  useEffect(() => {
+  const [shownPath, setShownPath] = useState(pathname);
+  if (shownPath !== pathname) {
+    setShownPath(pathname);
     setMobileOpen(false);
     setSearchOpen(false);
-  }, [pathname]);
+  }
 
   return (
     <header
       className={cn(
-        "sticky top-0 z-50 bg-cream border-b border-border transition-shadow",
-        scrolled && "shadow-sm"
+        "sticky top-0 z-50 border-b border-border/50 backdrop-blur-xl backdrop-saturate-150 transition-[background-color,box-shadow]",
+        // Glass: more opaque with the menu open, so the links stay readable
+        mobileOpen ? "bg-cream/90" : "bg-cream/60",
+        scrolled && "shadow-[0_4px_30px_rgba(26,26,26,0.08)]"
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -90,17 +95,13 @@ export default function Navbar() {
               {searchOpen ? <X size={16} /> : <Search size={16} />}
             </button>
 
+            <ThemeToggle />
+
             {/* Desktop auth */}
             <div className="hidden sm:flex items-center gap-2">
               <Link
-                href="/login"
-                className="text-xs font-sans font-semibold text-ink uppercase tracking-widest px-3 py-1.5 border border-transparent hover:border-border transition-colors"
-              >
-                Login ↓
-              </Link>
-              <Link
                 href="/subscribe"
-                className="text-xs font-sans font-semibold text-white bg-ink uppercase tracking-widest px-4 py-2 hover:bg-ink-muted transition-colors"
+                className="text-xs font-sans font-semibold text-cream bg-ink uppercase tracking-widest px-4 py-2 hover:bg-ink-muted transition-colors"
               >
                 Subscribe
               </Link>
@@ -121,15 +122,7 @@ export default function Navbar() {
         {/* Search bar */}
         {searchOpen && (
           <div className="py-3 border-t border-border">
-            <form
-              role="search"
-              onSubmit={(e) => {
-                e.preventDefault();
-                if (searchQuery.trim()) {
-                  window.location.href = `/search?q=${encodeURIComponent(searchQuery)}`;
-                }
-              }}
-            >
+            <Form action="/search" role="search" onSubmit={() => setSearchOpen(false)}>
               <label htmlFor="site-search" className="sr-only">
                 Search articles
               </label>
@@ -137,12 +130,13 @@ export default function Navbar() {
                 id="site-search"
                 type="search"
                 autoFocus
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
+                name="q"
+                required
+                maxLength={100}
                 placeholder="Search articles…"
                 className="w-full bg-transparent text-sm font-sans text-ink placeholder:text-ink-light focus:outline-none"
               />
-            </form>
+            </Form>
           </div>
         )}
       </div>
@@ -151,7 +145,7 @@ export default function Navbar() {
       {mobileOpen && (
         <nav
           aria-label="Mobile navigation"
-          className="lg:hidden bg-cream border-t border-border"
+          className="lg:hidden border-t border-border/60"
         >
           <ul className="flex flex-col py-4 px-4 gap-1">
             {NAV_LINKS.map(({ label, href }) => (
@@ -166,14 +160,8 @@ export default function Navbar() {
             ))}
             <li className="pt-3 flex gap-2">
               <Link
-                href="/login"
-                className="text-xs font-sans font-semibold text-ink uppercase tracking-widest px-4 py-2 border border-border"
-              >
-                Login
-              </Link>
-              <Link
                 href="/subscribe"
-                className="text-xs font-sans font-semibold text-white bg-ink uppercase tracking-widest px-4 py-2"
+                className="text-xs font-sans font-semibold text-cream bg-ink uppercase tracking-widest px-4 py-2"
               >
                 Subscribe
               </Link>

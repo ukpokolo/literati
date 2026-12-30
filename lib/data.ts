@@ -1,4 +1,4 @@
-import type { Post, TeamMember, JobOpening, SubmissionType, Comment } from "@/types";
+import type { Post, TeamMember, JobOpening, SubmissionType } from "@/types";
 
 // ---------------------------------------------------------------------------
 // Shared placeholder images (Unsplash — no auth needed)
@@ -15,7 +15,7 @@ const POETRY_IMGS = [
 ];
 const LETTER_IMGS = [
   "https://images.unsplash.com/photo-1553729784-e91953dec042?w=600&q=80",
-  "https://images.unsplash.com/photo-1467632499275-7a693a761056?w=600&q=80",
+  "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600&q=80",
   "https://images.unsplash.com/photo-1512314889357-e157c22f938d?w=600&q=80",
 ];
 const IMAGE_IMGS = [
@@ -72,7 +72,6 @@ Whatever forms emerge, what remains constant is poetry's essential function: to 
     featured,
     views: 12058,
     likes: 12020,
-    commentsCount: 10002,
     tags: ["community", "creativity", "writing"],
   };
 }
@@ -194,26 +193,6 @@ export const JOB_OPENINGS: JobOpening[] = [
     ],
   },
   {
-    id: "2",
-    title: "Associate Poetry Editor",
-    type: "Part-time",
-    location: "Remote",
-    description:
-      "We're looking for an experienced poetry editor to join our team and help curate our poetry section. The ideal candidate will have a strong background in contemporary poetry and previous editorial experience.",
-    responsibilities: [
-      "Review poetry submissions and provide feedback",
-      "Collaborate with the Poetry Editor on section planning",
-      "Write introductions and contextual notes for published poems",
-      "Participate in editorial meetings and planning sessions",
-    ],
-    requirements: [
-      "MFA in Creative Writing or equivalent experience",
-      "Minimum 2 years of editorial experience",
-      "Strong knowledge of contemporary poetry",
-      "Excellent written communication skills",
-    ],
-  },
-  {
     id: "3",
     title: "Journal Section Editor",
     type: "Part-time",
@@ -262,38 +241,5 @@ export const SUBMISSION_TYPES: SubmissionType[] = [
     description: "Submit up to 5 poems (no more than 10 pages total).",
     deadline: "Rolling Submissions",
     responseTime: "2–3 Weeks",
-  },
-];
-
-// ---------------------------------------------------------------------------
-// Comments
-// ---------------------------------------------------------------------------
-export const SAMPLE_COMMENTS: Comment[] = [
-  {
-    id: "c1",
-    author: "Sophia Williams",
-    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b977?w=80&q=80",
-    content:
-      "As a poetry professor, I've seen my students discover contemporary voices through TikTok and Instagram that they never would have encountered in traditional anthologies. The canon is expanding, and that's exciting!",
-    createdAt: "1 day ago",
-    likes: 28,
-  },
-  {
-    id: "c2",
-    author: "Sophia Williams",
-    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b977?w=80&q=80",
-    content:
-      "As a poetry professor, I've seen my students discover contemporary voices through TikTok and Instagram that they never would have encountered in traditional anthologies. The canon is expanding, and that's exciting!",
-    createdAt: "1 day ago",
-    likes: 44,
-  },
-  {
-    id: "c3",
-    author: "Sophia Williams",
-    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b977?w=80&q=80",
-    content:
-      "As a poetry professor, I've seen my students discover contemporary voices through TikTok and Instagram that they never would have encountered in traditional anthologies. The canon is expanding, and that's exciting!",
-    createdAt: "1 day ago",
-    likes: 36,
   },
 ];
