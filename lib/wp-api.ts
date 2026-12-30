@@ -155,7 +155,6 @@ function newestFirst(a: Post, b: Post) {
 
 export async function fetchPostsByCategory(
   category: ContentCategory,
-  _page = 1,
   perPage = 9
 ): Promise<Post[]> {
   try {
@@ -169,7 +168,7 @@ export async function fetchPostsByCategory(
 export async function fetchAllPosts(perCategory = 6): Promise<Post[]> {
   const posts = await Promise.all(
     CATEGORIES.map((category) =>
-      fetchPostsByCategory(category, 1, perCategory)
+      fetchPostsByCategory(category, perCategory)
     )
   );
 

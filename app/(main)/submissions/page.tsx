@@ -34,7 +34,7 @@ export default function SubmissionsPage() {
           <div className="max-w-2xl space-y-4 text-sm font-sans text-ink-muted leading-relaxed">
             <p>
               Literati welcomes submissions from writers and artists at all stages of their careers.
-              We're particularly interested in work that pushes boundaries, explores the human
+              We&apos;re particularly interested in work that pushes boundaries, explores the human
               experience in fresh ways, and represents diverse perspectives.
             </p>
             <p>

@@ -29,10 +29,12 @@ export default function Navbar() {
   }, []);
 
   // Close mobile menu on route change
-  useEffect(() => {
+  const [shownPath, setShownPath] = useState(pathname);
+  if (shownPath !== pathname) {
+    setShownPath(pathname);
     setMobileOpen(false);
     setSearchOpen(false);
-  }, [pathname]);
+  }
 
   return (
     <header

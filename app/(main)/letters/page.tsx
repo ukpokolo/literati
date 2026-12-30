@@ -6,10 +6,9 @@ export const metadata: Metadata = { title: "Letters" };
 export const revalidate = 60;
 
 export default async function LettersPage() {
-  const posts = await fetchPostsByCategory("letters", 1, 50);
+  const posts = await fetchPostsByCategory("letters", 50);
   return (
     <CategoryListingPage
-      category="letters"
       title="LETTERS"
       posts={posts}
       actionLabel="Read More"

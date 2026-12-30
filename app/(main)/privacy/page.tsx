@@ -56,7 +56,7 @@ export default function PrivacyPolicyPage() {
         {
           heading: "Your Choices",
           body: [
-            "Your Information: You may update or correct information about yourself at any time by emailing us at privacy@literati.com",
+            "Your Information: You may update or correct information about yourself at any time by emailing us at privacy@literati.com.ng",
             "Cookies: Most web browsers are set to accept cookies by default. You can usually choose to set your browser to remove or reject browser cookies.",
             "Promotional Communications: You may opt out of receiving promotional emails by following the instructions in those emails. If you opt out, we may still send you non-promotional communications.",
           ],
@@ -75,7 +75,7 @@ export default function PrivacyPolicyPage() {
         },
         {
           heading: "Contact Us",
-          body: "If you have any questions about this Privacy Policy, please contact us at: Email: privacy@literati.com — Postal Address: 123 Literary Lane, New York, NY 10001",
+          body: "If you have any questions about this Privacy Policy, please contact us at: Email: privacy@literati.com.ng",
         },
       ]}
       relatedLinks={[

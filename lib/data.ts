@@ -193,26 +193,6 @@ export const JOB_OPENINGS: JobOpening[] = [
     ],
   },
   {
-    id: "2",
-    title: "Associate Poetry Editor",
-    type: "Part-time",
-    location: "Remote",
-    description:
-      "We're looking for an experienced poetry editor to join our team and help curate our poetry section. The ideal candidate will have a strong background in contemporary poetry and previous editorial experience.",
-    responsibilities: [
-      "Review poetry submissions and provide feedback",
-      "Collaborate with the Poetry Editor on section planning",
-      "Write introductions and contextual notes for published poems",
-      "Participate in editorial meetings and planning sessions",
-    ],
-    requirements: [
-      "MFA in Creative Writing or equivalent experience",
-      "Minimum 2 years of editorial experience",
-      "Strong knowledge of contemporary poetry",
-      "Excellent written communication skills",
-    ],
-  },
-  {
     id: "3",
     title: "Journal Section Editor",
     type: "Part-time",

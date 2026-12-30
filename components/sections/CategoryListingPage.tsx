@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import type { Post, ContentCategory } from "@/types";
+import type { Post } from "@/types";
 import BackLink from "@/components/ui/BackLink";
 import SectionHeading from "@/components/ui/SectionHeading";
 import FilterTabs from "@/components/ui/FilterTabs";
@@ -12,14 +12,12 @@ import CityScapeDecoration from "@/components/ui/CityScapeDecoration";
 const POSTS_PER_PAGE = 9;
 
 interface CategoryListingPageProps {
-  category: ContentCategory;
   title: string;
   posts: Post[];
   actionLabel?: string;
 }
 
 export default function CategoryListingPage({
-  category,
   title,
   posts,
   actionLabel = "Read More",

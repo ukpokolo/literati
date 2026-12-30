@@ -158,7 +158,7 @@ export default async function HomePage() {
 
         {/* Scrollable row */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {allPosts.slice(4, 7).map((post) => (
+          {(allPosts.length > 4 ? allPosts.slice(4, 7) : allPosts).map((post) => (
             <PostCard key={post.id} post={post} variant="compact" />
           ))}
         </div>
@@ -191,14 +191,6 @@ export default async function HomePage() {
               stories, and insights delivered straight to your inbox.
             </p>
             <NewsletterForm variant="dark" className="max-w-sm" />
-          </div>
-          {/* Phone illustration placeholder */}
-          <div className="shrink-0 hidden lg:block">
-            <div className="w-40 h-72 border-4 border-white/20 rounded-3xl flex items-center justify-center">
-              <span className="text-white/20 font-sans text-xs text-center px-4">
-                📱 App Preview
-              </span>
-            </div>
           </div>
         </div>
       </section>

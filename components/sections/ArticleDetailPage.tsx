@@ -4,6 +4,7 @@ import { Eye, Heart, ArrowUpRight } from "lucide-react";
 import CategoryBadge from "@/components/ui/CategoryBadge";
 import BackLink from "@/components/ui/BackLink";
 import NewsletterForm from "@/components/ui/NewsletterForm";
+import ShareButtons from "@/components/ui/ShareButtons";
 import PostCard from "@/components/ui/PostCard";
 import CityScapeDecoration from "@/components/ui/CityScapeDecoration";
 import { formatNumber, categoryHref } from "@/lib/utils";
@@ -72,7 +73,7 @@ export default function ArticleDetailPage({
             )}
             {post.likes && (
               <span className="flex items-center gap-1">
-                <Heart size={13} /> {formatNumber(post.likes)} likes
+                <Heart size={13} /> {formatNumber(post.likes)} {post.likes === 1 ? "like" : "likes"}
               </span>
             )}
           </div>
@@ -94,23 +95,7 @@ export default function ArticleDetailPage({
             <span className="text-xs font-sans font-semibold uppercase tracking-widest text-ink-muted">
               Share this article:
             </span>
-            {[
-              { label: "Share on Facebook", href: "#", path: "M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" },
-              { label: "Share on Twitter", href: "#", path: "M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" },
-              { label: "Share on LinkedIn", href: "#", path: "M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z M4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" },
-              { label: "Copy link", href: "#", path: "M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71 M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" },
-            ].map(({ label, href, path }) => (
-              <a
-                key={label}
-                href={href}
-                aria-label={label}
-                className="w-8 h-8 border border-border flex items-center justify-center text-ink-muted hover:text-gold hover:border-gold transition-colors"
-              >
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-                  <path d={path} />
-                </svg>
-              </a>
-            ))}
+            <ShareButtons title={post.title} />
           </div>
 
           {/* Author bio */}

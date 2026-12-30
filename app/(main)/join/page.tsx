@@ -83,7 +83,7 @@ export default function JoinPage() {
             <span className="text-ink">JOIN LITERATI</span>
           </h1>
           <p className="max-w-2xl text-sm font-sans text-ink-muted leading-relaxed mb-8">
-            At Literati, we're building more than just a literary magazine — we're cultivating a
+            At Literati, we&apos;re building more than just a literary magazine — we&apos;re cultivating a
             community where creativity, critical thinking, and cultural engagement flourish. Our
             team members are passionate about literature and committed to elevating diverse voices
             and innovative writing. We value collaboration, inclusivity, and fresh perspectives.

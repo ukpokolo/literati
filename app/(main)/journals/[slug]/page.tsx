@@ -20,7 +20,7 @@ export default async function JournalDetailPage({ params }: Props) {
   const post = await fetchPostBySlug(slug, "journals");
   if (!post) notFound();
 
-  const related = (await fetchPostsByCategory("journals", 1, 4)).filter(
+  const related = (await fetchPostsByCategory("journals", 4)).filter(
     (p) => p.id !== post.id
   );
 

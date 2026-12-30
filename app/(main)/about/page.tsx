@@ -46,7 +46,7 @@ export default function AboutPage() {
             At Literati, we are passionate about celebrating the art of storytelling and the power of
             words. Our platform is dedicated to sharing insightful articles, creative writing, book
             reviews, and literary discussions that inspire and engage readers from all walks of life.
-            Whether you're a seasoned bibliophile or a casual reader, Literati is your go-to space for
+            Whether you&apos;re a seasoned bibliophile or a casual reader, Literati is your go-to space for
             discovering new ideas and exploring diverse perspectives.
           </p>
         </section>
