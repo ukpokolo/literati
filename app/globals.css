@@ -28,6 +28,10 @@ body {
 .font-serif { font-family: "Playfair Display", Georgia, serif; }
 .font-sans  { font-family: "Inter", system-ui, sans-serif; }
 
+/* Decorative shapes hang off the page edge; don't let them widen the page.
+   "clip" rather than "hidden" keeps the sticky header working. */
+main { overflow-x: clip; }
+
 /* Dotted decorative pattern */
 .dot-grid {
   background-image: radial-gradient(circle, #C9A84C 1px, transparent 1px);

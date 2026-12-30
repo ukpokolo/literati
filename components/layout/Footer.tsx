@@ -134,7 +134,7 @@ export default function Footer() {
                 ))}
               </ul>
             </nav>
-            <p className="text-xs font-sans text-white/30 whitespace-nowrap">
+            <p className="text-xs font-sans text-white/30 text-center sm:text-right">
               ALL RIGHTS RESERVED © THE PUBLIC KNOWLEDGE COMPANY 2016–2026
             </p>
           </div>

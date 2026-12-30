@@ -39,8 +39,10 @@ export default function Navbar() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-50 bg-cream border-b border-border transition-shadow",
-        scrolled && "shadow-sm"
+        "sticky top-0 z-50 border-b border-white/50 backdrop-blur-xl backdrop-saturate-150 transition-[background-color,box-shadow]",
+        // Glass: more opaque with the menu open, so the links stay readable
+        mobileOpen ? "bg-cream/90" : "bg-cream/60",
+        scrolled && "shadow-[0_4px_30px_rgba(26,26,26,0.08)]"
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -140,7 +142,7 @@ export default function Navbar() {
       {mobileOpen && (
         <nav
           aria-label="Mobile navigation"
-          className="lg:hidden bg-cream border-t border-border"
+          className="lg:hidden border-t border-border/60"
         >
           <ul className="flex flex-col py-4 px-4 gap-1">
             {NAV_LINKS.map(({ label, href }) => (
