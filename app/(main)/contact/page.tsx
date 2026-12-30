@@ -2,6 +2,7 @@
 import { useState } from "react";
 import BackLink from "@/components/ui/BackLink";
 import CityScapeDecoration from "@/components/ui/CityScapeDecoration";
+import Sparkle from "@/components/ui/Sparkle";
 
 export default function ContactPage() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -29,7 +30,7 @@ export default function ContactPage() {
             className="font-serif font-black leading-tight mb-6"
             style={{ fontSize: "clamp(2.5rem, 7vw, 5rem)" }}
           >
-            <span aria-hidden className="text-gold mr-3">✳</span>
+            <Sparkle className="text-gold mr-3" />
             <span className="text-gold">CONTACT</span>{" "}
             <span className="text-ink">US</span>
           </h1>

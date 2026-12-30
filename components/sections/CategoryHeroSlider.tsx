@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { Post } from "@/types";
 import { postHref } from "@/lib/utils";
+import Sparkle from "@/components/ui/Sparkle";
 
 interface CategoryHeroSliderProps {
   posts: Post[];
@@ -35,14 +36,14 @@ export default function CategoryHeroSlider({ posts }: CategoryHeroSliderProps) {
       {/* Content */}
       <div className="absolute bottom-8 left-8 right-24 text-white">
         <div className="flex items-center gap-3 mb-2">
-          <span className="text-gold text-xl" aria-hidden>✳</span>
+          <Sparkle className="text-gold text-xl" />
           <h2 className="font-serif font-black text-2xl md:text-3xl uppercase tracking-wide">
             {post.title}
           </h2>
         </div>
         <p className="text-sm font-sans uppercase tracking-widest opacity-80">
           {post.author.name}{" "}
-          <span className="text-gold mx-2" aria-hidden>✳</span>{" "}
+          <Sparkle className="text-gold mx-2" />{" "}
           {post.publishedAt}
         </p>
         <Link

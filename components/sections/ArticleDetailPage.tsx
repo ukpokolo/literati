@@ -9,6 +9,7 @@ import PostCard from "@/components/ui/PostCard";
 import CityScapeDecoration from "@/components/ui/CityScapeDecoration";
 import { formatNumber, categoryHref } from "@/lib/utils";
 import type { Post } from "@/types";
+import Sparkle from "@/components/ui/Sparkle";
 
 interface ArticleDetailPageProps {
   post: Post;
@@ -37,7 +38,7 @@ export default function ArticleDetailPage({
             <span className="text-xs font-sans text-ink-light uppercase tracking-wider">
               {post.author.name}
             </span>
-            <span aria-hidden className="text-gold">✳</span>
+            <Sparkle className="text-gold" />
             <span className="text-xs font-sans text-ink-light uppercase tracking-wider">
               {post.publishedAt}
             </span>
@@ -60,7 +61,7 @@ export default function ArticleDetailPage({
             id="article-title"
             className="font-serif font-black text-4xl md:text-5xl text-ink leading-tight mb-4"
           >
-            <span aria-hidden className="text-gold mr-2">✳</span>
+            <Sparkle className="text-gold mr-2" />
             {post.title}
           </h1>
 
@@ -127,7 +128,7 @@ export default function ArticleDetailPage({
         {/* Newsletter signup */}
         <aside className="max-w-3xl mx-auto mt-12 space-y-4" aria-label="Newsletter signup">
           <h2 className="font-serif font-black text-xl text-ink leading-snug">
-            <span aria-hidden className="text-gold">✳</span>{" "}
+            <Sparkle className="text-gold" />{" "}
             SUBSCRIBE TO{" "}
             <span className="text-gold">OUR NEWSLETTER</span>
           </h2>
@@ -145,7 +146,7 @@ export default function ArticleDetailPage({
               id="related-heading"
               className="font-serif font-black text-2xl text-ink flex items-center gap-2"
             >
-              <span aria-hidden className="text-gold">✳</span>
+              <Sparkle className="text-gold" />
               RELATED {relatedLabel.toUpperCase()}
             </h2>
             <Link

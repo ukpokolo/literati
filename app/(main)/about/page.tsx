@@ -4,6 +4,7 @@ import { Rocket, Lightbulb } from "lucide-react";
 import BackLink from "@/components/ui/BackLink";
 import CityScapeDecoration from "@/components/ui/CityScapeDecoration";
 import { TEAM_MEMBERS } from "@/lib/data";
+import Sparkle from "@/components/ui/Sparkle";
 
 export const metadata: Metadata = { title: "Who We Are" };
 
@@ -38,7 +39,7 @@ export default function AboutPage() {
         <section aria-labelledby="about-heading">
           <h1 id="about-heading" className="font-serif font-black leading-tight mb-6"
             style={{ fontSize: "clamp(3rem, 8vw, 6rem)" }}>
-            <span aria-hidden className="text-gold mr-3">✳</span>
+            <Sparkle className="text-gold mr-3" />
             <span className="text-gold">WHO</span>{" "}
             <span className="text-ink">WE ARE</span>
           </h1>
@@ -88,7 +89,7 @@ export default function AboutPage() {
 
           <div className="mb-10">
             <div className="flex items-center gap-3 mb-2">
-              <span aria-hidden className="text-gold text-2xl">✳</span>
+              <Sparkle className="text-gold text-2xl" />
               <h2
                 id="team-heading"
                 className="font-serif font-black text-3xl md:text-4xl text-ink uppercase"
@@ -117,7 +118,7 @@ export default function AboutPage() {
                   />
                   {/* Name overlay */}
                   <div className="absolute bottom-0 left-0 right-0 bg-ink/80 px-4 py-2 flex items-center gap-2">
-                    <span aria-hidden className="text-gold text-xs">✳</span>
+                    <Sparkle className="text-gold text-xs" />
                     <span className="text-white text-xs font-sans font-semibold">
                       {member.name}
                     </span>

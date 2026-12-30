@@ -4,6 +4,7 @@ import BackLink from "@/components/ui/BackLink";
 import CityScapeDecoration from "@/components/ui/CityScapeDecoration";
 import { JOB_OPENINGS } from "@/lib/data";
 import type { JobOpening } from "@/types";
+import Sparkle from "@/components/ui/Sparkle";
 
 export const metadata: Metadata = { title: "Join Our Team" };
 
@@ -78,7 +79,7 @@ export default function JoinPage() {
             className="font-serif font-black leading-tight mb-6"
             style={{ fontSize: "clamp(2rem, 6vw, 4.5rem)" }}
           >
-            <span aria-hidden className="text-gold mr-3">✳</span>
+            <Sparkle className="text-gold mr-3" />
             <span className="text-gold">WHY</span>{" "}
             <span className="text-ink">JOIN LITERATI</span>
           </h1>
