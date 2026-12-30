@@ -1,3 +1,5 @@
+import { decodeHTML } from "entities";
+import sanitizeHtml from "sanitize-html";
 import type { ContentCategory, Post } from "@/types";
 
 type WpCategoryConfig = {
@@ -64,10 +66,25 @@ const ALLOWED_IMAGE_HOSTS = new Set([
   "plus.unsplash.com",
   "songhai-lane.local",
   "secure.gravatar.com",
+  // Uploads served by the configured WordPress site
+  new URL(WP_GRAPHQL_URL).hostname,
 ]);
 
 function stripHtml(value?: string | null): string {
-  return value?.replace(/<[^>]+>/g, "").trim() ?? "";
+  return decodeHTML(value?.replace(/<[^>]+>/g, "") ?? "").trim();
+}
+
+// Article bodies are rendered as HTML, so only known-safe markup gets through.
+function cleanHtml(value?: string | null): string {
+  return sanitizeHtml(value ?? "", {
+    allowedTags: [...sanitizeHtml.defaults.allowedTags, "img", "del", "ins"],
+    allowedAttributes: {
+      ...sanitizeHtml.defaults.allowedAttributes,
+      img: ["src", "srcset", "sizes", "alt", "title", "width", "height", "loading"],
+      "*": ["class"],
+    },
+    allowedSchemes: ["http", "https", "mailto", "tel"],
+  }).trim();
 }
 
 function formatWpDate(date?: string | null): string {
@@ -150,11 +167,11 @@ function wpNodeToPost(node: WpPostNode, category: ContentCategory): Post {
     slug: node.slug ?? "",
     title,
     excerpt: stripHtml(node.excerpt),
-    content: stripHtml(node.content),
+    content: cleanHtml(node.content),
     category,
     subcategory: meta?.subcategory || "Personal",
     author: {
-      name: node.author?.node?.name ?? "Literati",
+      name: decodeHTML(node.author?.node?.name ?? "Literati"),
       slug: node.author?.node?.slug ?? "",
       avatar: node.author?.node?.avatar?.url
         ? normalizeImageUrl(node.author.node.avatar.url, "")
@@ -241,4 +258,54 @@ export async function fetchPostBySlug(
     console.error(error);
     return undefined;
   }
+}
+
+// Returns null when WordPress can't be searched, so that an outage
+// isn't reported to readers as "no results".
+export async function searchPosts(
+  term: string,
+  perCategory = 20
+): Promise<Post[] | null> {
+  const results = await Promise.allSettled(
+    (Object.keys(CATEGORY_CONFIG) as ContentCategory[]).map(async (category) => {
+      const field = CATEGORY_CONFIG[category].listField;
+
+      const query = `
+        query SearchPosts($first: Int!, $search: String!) {
+          ${field}(first: $first, where: { search: $search }) {
+            nodes {
+              ${POST_FIELDS}
+            }
+          }
+        }
+      `;
+
+      const data = await requestGraphQL<Record<string, { nodes?: WpPostNode[] }>>(
+        query,
+        { first: perCategory, search: term }
+      );
+
+      return (data[field]?.nodes ?? [])
+        .filter((node) => node.slug)
+        .map((node) => wpNodeToPost(node, category));
+    })
+  );
+
+  const posts: Post[] = [];
+  let failed = 0;
+
+  for (const result of results) {
+    if (result.status === "fulfilled") {
+      posts.push(...result.value);
+    } else {
+      failed += 1;
+      console.error(result.reason);
+    }
+  }
+
+  if (failed === results.length) return null;
+
+  return posts.sort(
+    (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)
+  );
 }

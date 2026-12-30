@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import Form from "next/form";
 import { ArrowUpRight, Star } from "lucide-react";
 
 import PostCard from "@/components/ui/PostCard";
@@ -50,18 +51,12 @@ export default async function HomePage() {
         </div>
 
         {/* CTA row */}
-        <div className="flex items-center justify-between mb-10">
+        <div className="flex justify-center mb-10">
           <Link
             href="/subscribe"
             className="inline-flex items-center gap-2 bg-ink text-white text-xs font-sans font-bold uppercase tracking-widest px-6 py-3 hover:bg-ink-muted transition-colors"
           >
             Subscribe
-          </Link>
-          <Link
-            href="/login"
-            className="text-xs font-sans font-semibold text-ink uppercase tracking-widest px-5 py-3 border border-border hover:bg-cream-dark transition-colors"
-          >
-            Login
           </Link>
         </div>
 
@@ -251,18 +246,21 @@ export default async function HomePage() {
           {/* Sidebar */}
           <aside className="space-y-6" aria-label="Sidebar">
             {/* Search */}
-            <form role="search" className="flex border border-border overflow-hidden">
+            <Form action="/search" role="search" className="flex border border-border overflow-hidden">
               <label htmlFor="sidebar-search" className="sr-only">Search articles</label>
               <input
                 id="sidebar-search"
+                name="q"
                 type="search"
+                required
+                maxLength={100}
                 placeholder="Search articles…"
                 className="flex-1 px-4 py-3 text-sm font-sans bg-transparent text-ink placeholder:text-ink-light focus:outline-none"
               />
               <button type="submit" className="px-4 text-ink-muted hover:text-gold transition-colors" aria-label="Submit search">
                 🔍
               </button>
-            </form>
+            </Form>
 
             {/* Brand blurb */}
             <div className="border border-border p-6 space-y-2">

@@ -1,4 +1,4 @@
-import type { Post, TeamMember, JobOpening, SubmissionType, Comment } from "@/types";
+import type { Post, TeamMember, JobOpening, SubmissionType } from "@/types";
 
 // ---------------------------------------------------------------------------
 // Shared placeholder images (Unsplash — no auth needed)
@@ -72,7 +72,6 @@ Whatever forms emerge, what remains constant is poetry's essential function: to 
     featured,
     views: 12058,
     likes: 12020,
-    commentsCount: 10002,
     tags: ["community", "creativity", "writing"],
   };
 }
@@ -262,38 +261,5 @@ export const SUBMISSION_TYPES: SubmissionType[] = [
     description: "Submit up to 5 poems (no more than 10 pages total).",
     deadline: "Rolling Submissions",
     responseTime: "2–3 Weeks",
-  },
-];
-
-// ---------------------------------------------------------------------------
-// Comments
-// ---------------------------------------------------------------------------
-export const SAMPLE_COMMENTS: Comment[] = [
-  {
-    id: "c1",
-    author: "Sophia Williams",
-    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b977?w=80&q=80",
-    content:
-      "As a poetry professor, I've seen my students discover contemporary voices through TikTok and Instagram that they never would have encountered in traditional anthologies. The canon is expanding, and that's exciting!",
-    createdAt: "1 day ago",
-    likes: 28,
-  },
-  {
-    id: "c2",
-    author: "Sophia Williams",
-    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b977?w=80&q=80",
-    content:
-      "As a poetry professor, I've seen my students discover contemporary voices through TikTok and Instagram that they never would have encountered in traditional anthologies. The canon is expanding, and that's exciting!",
-    createdAt: "1 day ago",
-    likes: 44,
-  },
-  {
-    id: "c3",
-    author: "Sophia Williams",
-    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b977?w=80&q=80",
-    content:
-      "As a poetry professor, I've seen my students discover contemporary voices through TikTok and Instagram that they never would have encountered in traditional anthologies. The canon is expanding, and that's exciting!",
-    createdAt: "1 day ago",
-    likes: 36,
   },
 ];

@@ -21,17 +21,7 @@ export interface Post {
   featured?: boolean;
   views?: number;
   likes?: number;
-  commentsCount?: number;
   tags?: string[];
-}
-
-export interface Comment {
-  id: string;
-  author: string;
-  avatar?: string;
-  content: string;
-  createdAt: string;
-  likes?: number;
 }
 
 export interface TeamMember {

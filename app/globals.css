@@ -51,6 +51,36 @@ body {
 }
 .prose-literati p + p { margin-top: 1.25em; }
 
+/* Article bodies come from WordPress as plain HTML, so style the elements
+   here. :where() keeps these weaker than classes used elsewhere. */
+.prose-literati { overflow-wrap: break-word; }
+.prose-literati > :where(* + *) { margin-top: 1.25em; }
+.prose-literati :where(h1, h2, h3, h4, h5, h6) {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  color: #1A1A1A;
+  line-height: 1.3;
+}
+.prose-literati :where(h1, h2) { font-size: 1.5em; }
+.prose-literati :where(h3) { font-size: 1.25em; }
+.prose-literati > :where(h1, h2, h3, h4) { margin-top: 2em; }
+.prose-literati :where(a) { color: #1A1A1A; text-decoration: underline; text-decoration-color: #C9A84C; }
+.prose-literati :where(ul) { list-style: disc; padding-left: 1.5em; }
+.prose-literati :where(ol) { list-style: decimal; padding-left: 1.5em; }
+.prose-literati :where(blockquote) { border-left: 3px solid #C9A84C; padding-left: 1.25em; font-style: italic; }
+.prose-literati :where(img) { max-width: 100%; height: auto; margin-inline: auto; }
+.prose-literati :where(figcaption) { font-size: 0.85em; text-align: center; color: #6B6B6B; margin-top: 0.5em; }
+/* WordPress verse and preformatted blocks: keep the poet's line breaks. */
+.prose-literati :where(pre) { white-space: pre-wrap; font-family: inherit; }
+.prose-literati :where(hr) { border-color: #E0D8CC; }
+.prose-literati :where(table) { display: block; overflow-x: auto; border-collapse: collapse; }
+.prose-literati :where(th, td) { border: 1px solid #E0D8CC; padding: 0.4em 0.75em; }
+.prose-literati .has-text-align-center { text-align: center; }
+.prose-literati .has-text-align-right { text-align: right; }
+.prose-literati .alignleft { float: left; margin: 0 1.25em 1em 0; }
+.prose-literati .alignright { float: right; margin: 0 0 1em 1.25em; }
+.prose-literati::after { content: ""; display: block; clear: both; }
+
 .category-badge {
   display: inline-flex;
   align-items: center;

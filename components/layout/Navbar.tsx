@@ -1,6 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Form from "next/form";
 import { usePathname } from "next/navigation";
 import { Search, X, Menu } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -19,7 +20,6 @@ export default function Navbar() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const [searchQuery, setSearchQuery] = useState("");
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -93,12 +93,6 @@ export default function Navbar() {
             {/* Desktop auth */}
             <div className="hidden sm:flex items-center gap-2">
               <Link
-                href="/login"
-                className="text-xs font-sans font-semibold text-ink uppercase tracking-widest px-3 py-1.5 border border-transparent hover:border-border transition-colors"
-              >
-                Login ↓
-              </Link>
-              <Link
                 href="/subscribe"
                 className="text-xs font-sans font-semibold text-white bg-ink uppercase tracking-widest px-4 py-2 hover:bg-ink-muted transition-colors"
               >
@@ -121,15 +115,7 @@ export default function Navbar() {
         {/* Search bar */}
         {searchOpen && (
           <div className="py-3 border-t border-border">
-            <form
-              role="search"
-              onSubmit={(e) => {
-                e.preventDefault();
-                if (searchQuery.trim()) {
-                  window.location.href = `/search?q=${encodeURIComponent(searchQuery)}`;
-                }
-              }}
-            >
+            <Form action="/search" role="search" onSubmit={() => setSearchOpen(false)}>
               <label htmlFor="site-search" className="sr-only">
                 Search articles
               </label>
@@ -137,12 +123,13 @@ export default function Navbar() {
                 id="site-search"
                 type="search"
                 autoFocus
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
+                name="q"
+                required
+                maxLength={100}
                 placeholder="Search articles…"
                 className="w-full bg-transparent text-sm font-sans text-ink placeholder:text-ink-light focus:outline-none"
               />
-            </form>
+            </Form>
           </div>
         )}
       </div>
@@ -165,12 +152,6 @@ export default function Navbar() {
               </li>
             ))}
             <li className="pt-3 flex gap-2">
-              <Link
-                href="/login"
-                className="text-xs font-sans font-semibold text-ink uppercase tracking-widest px-4 py-2 border border-border"
-              >
-                Login
-              </Link>
               <Link
                 href="/subscribe"
                 className="text-xs font-sans font-semibold text-white bg-ink uppercase tracking-widest px-4 py-2"
